@@ -1,0 +1,32 @@
+{
+  "name": "meshdecoder",
+  "version": "0.1.0",
+  "description": "Meshtastic mesh packet decode helpers for MQTT",
+  "main": "index.js",
+  "type": "commonjs",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "meshtasticUtils.js",
+    "README.md",
+    "LICENSE",
+    "examples/"
+  ],
+  "keywords": [
+    "meshtastic",
+    "mqtt",
+    "protobuf",
+    "mesh",
+    "decoder"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mqtt": "^5.15.0",
+    "protobufjs": "^8.0.0"
+  }
+}
